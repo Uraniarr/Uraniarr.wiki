@@ -98,19 +98,19 @@ The `v.1` will always remains.
 
 #### Practical Examples
 
-####### Author / Series / Number – Title
+##### Author / Series / Number – Title
 
 ```
 {{author.name}}/{{series.name}}/{{book.position} - }{{book.name}}
 ```
 
-####### Series fallback to Author
+##### Series fallback to Author
 
 ```
 {{series.name ?? author.name}}/{{book.position} - }{{book.name}}
 ```
 
-####### Author / Title
+##### Author / Title
 
 ```
 {{author.name}}/{{book.name}}
